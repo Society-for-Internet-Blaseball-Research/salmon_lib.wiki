@@ -3,6 +3,7 @@
 ### .bse:
 - Name
 - Abbreviation
+- Index (just by the order stocks are specified in)
 - Production parameter A (can be set by year (.enh files))
 - Msy escapement estimate
 - Idl for calibration
