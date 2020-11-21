@@ -17,7 +17,7 @@
 - Adult equivalent factors (2, 3, 4, 5)
 - Exploitation rates for fisheries (ages 2, 3, 4, 5) <- this is kinda part of fisheries too. crisp do be like this
 
-### .ev:
+### .ev/.evo:
 - EV scalars per year
 
 ## Optional
