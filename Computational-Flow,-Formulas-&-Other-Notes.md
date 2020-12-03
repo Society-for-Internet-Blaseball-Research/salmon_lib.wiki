@@ -14,8 +14,6 @@ Computational Flow, Formulas & Other Notes
 - spawning escapement
 - production of progeny in the next year
 
-
-
 #### Population Ageing
     - just a straight up Age+1?
 
